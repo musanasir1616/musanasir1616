@@ -7,9 +7,6 @@ I build AI systems that run in production, and the backends behind them. My curr
 
 Outside client work I publish research on explainable AI and network security, and I teach backend development.
 
-[Website](https://nasirmusa.com/)
-<!-- To add more links, put them on this line: [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) and [Email](mailto:YOUR-EMAIL) -->
-
 ## What I work on
 
 - **RAG and LLM applications.** Retrieval pipelines with LangChain, embeddings in pgvector, Gemini on Vertex AI.
@@ -40,5 +37,5 @@ Outside client work I publish research on explainable AI and network security, a
 </picture>
 
 <!-- Job search line. Delete these comment marks to show it:
-**Open to AI engineer roles.** Remote, Europe and the Gulf. Best way to reach me is the website above.
+**Open to AI engineer roles.** Remote, Europe and the Gulf.
 -->
