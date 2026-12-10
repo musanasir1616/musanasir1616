@@ -3,7 +3,7 @@
   <img alt="Nasir Musa, AI and Backend Developer" src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build AI systems that run in production, and the backends behind them. At Qorebox I work on a retrieval-augmented generation (RAG) system deployed for a client, built with LangChain, Gemini on Vertex AI and pgvector on PostgreSQL.
+I build AI systems that run in production, and the backends behind them. My current work is a retrieval-augmented generation (RAG) system deployed for a client, built with LangChain, Gemini on Vertex AI and pgvector on PostgreSQL.
 
 Outside client work I publish research on explainable AI and network security, and I teach backend development.
 
