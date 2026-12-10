@@ -23,6 +23,22 @@ Outside client work I publish research on explainable AI and network security, a
   <img alt="Tools: Python, LangChain, Vertex AI, pgvector, FastAPI, NestJS, Node.js, PostgreSQL, Prisma, Next.js, React, TypeScript, Tailwind CSS, Docker, CI/CD, GitHub Actions, AWS, Google Cloud" src="assets/stack-light.svg" width="100%">
 </picture>
 
+## Featured work
+
+<a href="https://github.com/musanasir1616/Resume">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-dark.svg">
+    <img alt="Resume: my resume site in HTML, CSS and JavaScript" src="assets/card-resume-light.svg" width="100%">
+  </picture>
+</a>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img alt="Isometric skyline of my contributions over the last year" src="assets/skyline-light.svg" width="100%">
+</picture>
+
 <!-- Job search line. Delete these comment marks to show it:
 **Open to AI engineer roles.** Remote, Europe and the Gulf. Best way to reach me is the website above.
 -->
