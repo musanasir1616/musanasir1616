@@ -14,11 +14,13 @@ Outside client work I publish research on explainable AI and network security, a
 
 - **RAG and LLM applications.** Retrieval pipelines with LangChain, embeddings in pgvector, Gemini on Vertex AI.
 - **Explainable AI and security.** Four peer-reviewed IEEE conference papers on network security and explainable AI. Now studying where SHAP and LIME disagree on Nigerian digital lending data.
-- **Backend and cloud.** Python and Node services on PostgreSQL, shipped with Docker on AWS.
+- **Backend.** Python (FastAPI) and Node (NestJS) services on PostgreSQL with Prisma.
+- **Frontend.** Web apps in Next.js, React and TypeScript, styled with Tailwind CSS.
+- **DevOps and cloud.** Docker, CI/CD pipelines, and deployments on AWS (EC2, S3, RDS, ECR) and Google Cloud.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Tools: Python, LangChain, Vertex AI, pgvector, FastAPI, NestJS, Node.js, Next.js, PostgreSQL, Prisma, Docker, AWS, Google Cloud, GitHub Actions" src="assets/stack-light.svg" width="100%">
+  <img alt="Tools: Python, LangChain, Vertex AI, pgvector, FastAPI, NestJS, Node.js, PostgreSQL, Prisma, Next.js, React, TypeScript, Tailwind CSS, Docker, CI/CD, GitHub Actions, AWS, Google Cloud" src="assets/stack-light.svg" width="100%">
 </picture>
 
 <!-- Job search line. Delete these comment marks to show it:
