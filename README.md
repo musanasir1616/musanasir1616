@@ -22,10 +22,10 @@ Outside client work I publish research on explainable AI and network security, a
 
 ## Featured work
 
-<a href="https://github.com/musanasir1616/Resume">
+<a href="https://github.com/musanasir1616/same-model-different-reasons">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-dark.svg">
-    <img alt="Resume: my resume site in HTML, CSS and JavaScript" src="assets/card-resume-light.svg" width="100%">
+    <img alt="Same Model, Different Reasons: SHAP and LIME disagreement on Nigerian digital lending data" src="assets/card-resume-light.svg" width="100%">
   </picture>
 </a>
 
