@@ -24,8 +24,8 @@ Outside client work I publish research on explainable AI and network security, a
 
 <a href="https://github.com/musanasir1616/same-model-different-reasons">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-dark.svg">
-    <img alt="Same Model, Different Reasons: SHAP and LIME disagreement on Nigerian digital lending data" src="assets/card-resume-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-research-dark.svg">
+    <img alt="Same Model, Different Reasons: SHAP and LIME disagreement on Nigerian digital lending data" src="assets/card-research-light.svg" width="100%">
   </picture>
 </a>
 
