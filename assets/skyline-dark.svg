@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 359" width="1000" height="359" role="img" aria-label="Contribution skyline: 3,216 contributions in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" width="1000" height="362" role="img" aria-label="Contribution skyline: 3,217 contributions in the last year">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1020"/><stop offset="1" stop-color="#0e2a36"/></linearGradient></defs>
-<rect width="1000" height="359" rx="14" fill="url(#bg)"/>
+<rect width="1000" height="362" rx="14" fill="url(#bg)"/>
 <g transform="translate(83.3 62.3) scale(0.9209)">
 <polygon points="0.9,-0.8 16.0,2.2 10.1,7.5 -5.0,4.5" fill="#13202e"/>
 <polygon points="18.9,2.8 34.0,5.8 28.1,11.1 13.0,8.1" fill="#13202e"/>
@@ -925,17 +925,20 @@
 <polygon points="835.0,207.6 850.1,210.6 850.1,223.3 835.0,220.3" fill="#0e4a46"/>
 <polygon points="856.0,205.3 850.1,210.6 850.1,223.3 856.0,218.0" fill="#0b3734"/>
 <polygon points="840.9,202.3 856.0,205.3 850.1,210.6 835.0,207.6" fill="#125c57"/>
-<polygon points="901.9,217.9 917.0,220.9 911.1,226.2 896.0,223.2" fill="#13202e"/>
+<polygon points="896.0,214.5 911.1,217.6 911.1,227.8 896.0,224.8" fill="#0e4642"/>
+<polygon points="917.0,212.3 911.1,217.6 911.1,227.8 917.0,222.5" fill="#0b3532"/>
+<polygon points="901.9,209.2 917.0,212.3 911.1,217.6 896.0,214.5" fill="#125853"/>
 <polygon points="858.9,217.0 874.0,220.0 868.1,225.3 853.0,222.3" fill="#13202e"/>
 <polygon points="876.9,220.6 892.0,223.6 886.1,228.9 871.0,225.9" fill="#13202e"/>
+<polygon points="894.9,224.2 910.0,227.2 904.1,232.5 889.0,229.5" fill="#13202e"/>
 </g>
-<text x="48" y="289" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">3,216 contributions in the last year</text>
-<text x="48" y="311" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Busiest day: 138 on Oct 7, 2026</text>
-<text x="48" y="340" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Less</text>
-<rect x="84" y="329" width="14" height="14" rx="3" fill="#13202e"/>
-<rect x="103" y="329" width="14" height="14" rx="3" fill="#134e4a"/>
-<rect x="122" y="329" width="14" height="14" rx="3" fill="#0f776f"/>
-<rect x="141" y="329" width="14" height="14" rx="3" fill="#15b8a6"/>
-<rect x="160" y="329" width="14" height="14" rx="3" fill="#5eead4"/>
-<text x="183" y="340" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">More</text>
+<text x="48" y="292" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">3,217 contributions in the last year</text>
+<text x="48" y="314" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Busiest day: 138 on Oct 7, 2026</text>
+<text x="48" y="343" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Less</text>
+<rect x="84" y="332" width="14" height="14" rx="3" fill="#13202e"/>
+<rect x="103" y="332" width="14" height="14" rx="3" fill="#134e4a"/>
+<rect x="122" y="332" width="14" height="14" rx="3" fill="#0f776f"/>
+<rect x="141" y="332" width="14" height="14" rx="3" fill="#15b8a6"/>
+<rect x="160" y="332" width="14" height="14" rx="3" fill="#5eead4"/>
+<text x="183" y="343" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">More</text>
 </svg>
